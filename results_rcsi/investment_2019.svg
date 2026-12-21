@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="840">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-size="21" font-family="Arial">Инвестиции организаций без малого бизнеса, тыс. руб., 2019</text>
+<text x="340" y="66" text-anchor="end" font-family="Arial" font-size="13">Городские округа Удмуртской Республики</text>
+<rect x="355" y="52" width="520.0" height="17" fill="#287c9e"/>
+<text x="882.0" y="66" font-family="Arial" font-size="13">4.99257e+07</text>
+<text x="340" y="91" text-anchor="end" font-family="Arial" font-size="13">Город Ижевск</text>
+<rect x="355" y="77" width="449.5" height="17" fill="#287c9e"/>
+<text x="811.5" y="91" font-family="Arial" font-size="13">4.31547e+07</text>
+<text x="340" y="116" text-anchor="end" font-family="Arial" font-size="13">Увинский муниципальный район</text>
+<rect x="355" y="102" width="34.5" height="17" fill="#287c9e"/>
+<text x="396.5" y="116" font-family="Arial" font-size="13">3.31597e+06</text>
+<text x="340" y="141" text-anchor="end" font-family="Arial" font-size="13">Город Воткинск</text>
+<rect x="355" y="127" width="22.9" height="17" fill="#287c9e"/>
+<text x="384.9" y="141" font-family="Arial" font-size="13">2.20181e+06</text>
+<text x="340" y="166" text-anchor="end" font-family="Arial" font-size="13">Город Глазов</text>
+<rect x="355" y="152" width="22.0" height="17" fill="#287c9e"/>
+<text x="384.0" y="166" font-family="Arial" font-size="13">2.11043e+06</text>
+<text x="340" y="191" text-anchor="end" font-family="Arial" font-size="13">Завьяловский муниципальный район</text>
+<rect x="355" y="177" width="20.1" height="17" fill="#287c9e"/>
+<text x="382.1" y="191" font-family="Arial" font-size="13">1.92812e+06</text>
+<text x="340" y="216" text-anchor="end" font-family="Arial" font-size="13">Город Сарапул</text>
+<rect x="355" y="202" width="14.9" height="17" fill="#287c9e"/>
+<text x="376.9" y="216" font-family="Arial" font-size="13">1.43362e+06</text>
+<text x="340" y="241" text-anchor="end" font-family="Arial" font-size="13">Кезский муниципальный район</text>
+<rect x="355" y="227" width="12.5" height="17" fill="#287c9e"/>
+<text x="374.5" y="241" font-family="Arial" font-size="13">1.20281e+06</text>
+<text x="340" y="266" text-anchor="end" font-family="Arial" font-size="13">Город Можга</text>
+<rect x="355" y="252" width="10.7" height="17" fill="#287c9e"/>
+<text x="372.7" y="266" font-family="Arial" font-size="13">1.02513e+06</text>
+<text x="340" y="291" text-anchor="end" font-family="Arial" font-size="13">Сарапульский муниципальный район</text>
+<rect x="355" y="277" width="8.5" height="17" fill="#287c9e"/>
+<text x="370.5" y="291" font-family="Arial" font-size="13">815449</text>
+<text x="340" y="316" text-anchor="end" font-family="Arial" font-size="13">Шарканский муниципальный район</text>
+<rect x="355" y="302" width="7.4" height="17" fill="#287c9e"/>
+<text x="369.4" y="316" font-family="Arial" font-size="13">707408</text>
+<text x="340" y="341" text-anchor="end" font-family="Arial" font-size="13">Вавожский муниципальный район</text>
+<rect x="355" y="327" width="6.4" height="17" fill="#287c9e"/>
+<text x="368.4" y="341" font-family="Arial" font-size="13">610227</text>
+<text x="340" y="366" text-anchor="end" font-family="Arial" font-size="13">Алнашский муниципальный район</text>
+<rect x="355" y="352" width="5.8" height="17" fill="#287c9e"/>
+<text x="367.8" y="366" font-family="Arial" font-size="13">556884</text>
+<text x="340" y="391" text-anchor="end" font-family="Arial" font-size="13">Можгинский муниципальный район</text>
+<rect x="355" y="377" width="5.3" height="17" fill="#287c9e"/>
+<text x="367.3" y="391" font-family="Arial" font-size="13">509493</text>
+<text x="340" y="416" text-anchor="end" font-family="Arial" font-size="13">Глазовский муниципальный район</text>
+<rect x="355" y="402" width="4.5" height="17" fill="#287c9e"/>
+<text x="366.5" y="416" font-family="Arial" font-size="13">427915</text>
+<text x="340" y="441" text-anchor="end" font-family="Arial" font-size="13">Киясовский муниципальный район</text>
+<rect x="355" y="427" width="4.0" height="17" fill="#287c9e"/>
+<text x="366.0" y="441" font-family="Arial" font-size="13">380135</text>
+<text x="340" y="466" text-anchor="end" font-family="Arial" font-size="13">Малопургинский муниципальный район</text>
+<rect x="355" y="452" width="3.3" height="17" fill="#287c9e"/>
+<text x="365.3" y="466" font-family="Arial" font-size="13">316868</text>
+<text x="340" y="491" text-anchor="end" font-family="Arial" font-size="13">Каракулинский муниципальный район</text>
+<rect x="355" y="477" width="3.2" height="17" fill="#287c9e"/>
+<text x="365.2" y="491" font-family="Arial" font-size="13">303625</text>
+<text x="340" y="516" text-anchor="end" font-family="Arial" font-size="13">Балезинский муниципальный район</text>
+<rect x="355" y="502" width="3.0" height="17" fill="#287c9e"/>
+<text x="365.0" y="516" font-family="Arial" font-size="13">287981</text>
+<text x="340" y="541" text-anchor="end" font-family="Arial" font-size="13">Игринский муниципальный район</text>
+<rect x="355" y="527" width="2.8" height="17" fill="#287c9e"/>
+<text x="364.8" y="541" font-family="Arial" font-size="13">268340</text>
+<text x="340" y="566" text-anchor="end" font-family="Arial" font-size="13">Воткинский муниципальный район</text>
+<rect x="355" y="552" width="2.6" height="17" fill="#287c9e"/>
+<text x="364.6" y="566" font-family="Arial" font-size="13">254221</text>
+<text x="340" y="591" text-anchor="end" font-family="Arial" font-size="13">Дебесский муниципальный район</text>
+<rect x="355" y="577" width="1.9" height="17" fill="#287c9e"/>
+<text x="363.9" y="591" font-family="Arial" font-size="13">182134</text>
+<text x="340" y="616" text-anchor="end" font-family="Arial" font-size="13">Граховский муниципальный район</text>
+<rect x="355" y="602" width="1.7" height="17" fill="#287c9e"/>
+<text x="363.7" y="616" font-family="Arial" font-size="13">159159</text>
+<text x="340" y="641" text-anchor="end" font-family="Arial" font-size="13">Камбарский муниципальный район</text>
+<rect x="355" y="627" width="1.7" height="17" fill="#287c9e"/>
+<text x="363.7" y="641" font-family="Arial" font-size="13">158633</text>
+<text x="340" y="666" text-anchor="end" font-family="Arial" font-size="13">Ярский муниципальный район</text>
+<rect x="355" y="652" width="1.3" height="17" fill="#287c9e"/>
+<text x="363.3" y="666" font-family="Arial" font-size="13">127752</text>
+<text x="340" y="691" text-anchor="end" font-family="Arial" font-size="13">Якшур-Бодьинский муниципальный район</text>
+<rect x="355" y="677" width="1.1" height="17" fill="#287c9e"/>
+<text x="363.1" y="691" font-family="Arial" font-size="13">107445</text>
+<text x="340" y="716" text-anchor="end" font-family="Arial" font-size="13">Юкаменский муниципальный район</text>
+<rect x="355" y="702" width="1.1" height="17" fill="#287c9e"/>
+<text x="363.1" y="716" font-family="Arial" font-size="13">105943</text>
+<text x="340" y="741" text-anchor="end" font-family="Arial" font-size="13">Селтинский муниципальный район</text>
+<rect x="355" y="727" width="0.9" height="17" fill="#287c9e"/>
+<text x="362.9" y="741" font-family="Arial" font-size="13">89071</text>
+<text x="340" y="766" text-anchor="end" font-family="Arial" font-size="13">Красногорский муниципальный район</text>
+<rect x="355" y="752" width="0.8" height="17" fill="#287c9e"/>
+<text x="362.8" y="766" font-family="Arial" font-size="13">79718</text>
+<text x="340" y="791" text-anchor="end" font-family="Arial" font-size="13">Кизнерский муниципальный район</text>
+<rect x="355" y="777" width="0.5" height="17" fill="#287c9e"/>
+<text x="362.5" y="791" font-family="Arial" font-size="13">45765</text>
+<text x="340" y="816" text-anchor="end" font-family="Arial" font-size="13">Сюмсинский муниципальный район</text>
+<rect x="355" y="802" width="0.4" height="17" fill="#287c9e"/>
+<text x="362.4" y="816" font-family="Arial" font-size="13">37751</text>
+</svg>
