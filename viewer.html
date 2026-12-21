@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Показатели Удмуртии</title>
+<style>
+body{font:16px system-ui,sans-serif;background:#f2f5f8;color:#192c3c;margin:0}
+main{max-width:900px;margin:36px auto;padding:24px;background:white;border-radius:14px}
+label{display:block;font-weight:600;margin:16px 0 6px}
+select,button{font:inherit;padding:10px;border:1px solid #a6b7c4;border-radius:7px;width:100%;box-sizing:border-box}
+button{background:#176987;color:white;border:0;margin-top:20px;cursor:pointer}
+button:disabled{opacity:.5}small{color:#526575}.result{border-top:1px solid #d4dfe6;padding:14px 0}
+.value{font-size:24px;font-weight:650}pre{white-space:pre-wrap;overflow-wrap:anywhere}#status{margin-top:18px}
+</style></head><body><main>
+<h1>Показатели Удмуртии</h1>
+<small>РЦНИ · городские округа и муниципальные районы в границах периода</small>
+<label for="district">Район или городской округ</label><select id="district"></select>
+<label for="indicator">Показатель</label><select id="indicator"></select>
+<label for="year">Год</label><select id="year"></select>
+<button id="show">Показать значение</button>
+<div id="status" role="status"></div><section id="results"></section>
+</main><script>
+const district=document.getElementById('district'), indicator=document.getElementById('indicator'),
+year=document.getElementById('year'), msg=document.getElementById('status'),
+results=document.getElementById('results'), button=document.getElementById('show');
+async function api(path,params={}){
+ const response=await fetch('/api/'+path+'?'+new URLSearchParams(params));
+ const data=await response.json();
+ if(!response.ok) throw Error(data.error||'Ошибка загрузки');
+ return data;
+}
+function options(el,rows,key,label){
+ el.replaceChildren();
+ for(const row of rows){const opt=document.createElement('option');opt.value=row[key];opt.textContent=label(row);el.append(opt);}
+}
+function clear(){results.replaceChildren();msg.textContent='';}
+function fail(e){msg.textContent='Ошибка: '+e.message;button.disabled=true;}
+async function years(){
+ clear();button.disabled=true;
+ const rows=await api('years',{district:district.value,indicator:indicator.value});
+ options(year,rows,'year',r=>r.year);button.disabled=!rows.length;
+}
+async function indicators(){
+ clear();button.disabled=true;
+ const rows=await api('indicators',{district:district.value});
+ options(indicator,rows,'indicator_id',r=>r.indicator+' ('+r.unit+')');
+ await years();
+}
+async function show(){
+ clear();button.disabled=true;msg.textContent='Загрузка…';
+ try{
+ const rows=await api('values',{district:district.value,indicator:indicator.value,year:year.value});
+ msg.textContent=rows.length?'Найдено записей: '+rows.length:'Значение отсутствует.';
+ for(const row of rows){
+ const box=document.createElement('div');box.className='result';
+ const val=document.createElement('div');val.className='value';val.textContent=row.value+' '+row.unit;box.append(val);
+ const period=document.createElement('small');period.textContent=row.period;box.append(period);
+ if(Object.keys(row.categories).length){
+ const details=document.createElement('details'), summary=document.createElement('summary'), pre=document.createElement('pre');
+ summary.textContent='Категории';pre.textContent=Object.entries(row.categories).map(([k,v])=>k+': '+v).join('\n');
+ details.append(summary,pre);box.append(details);}
+ results.append(box);}
+ }catch(e){fail(e);}finally{button.disabled=!year.value;}
+}
+district.addEventListener('change',()=>indicators().catch(fail));
+indicator.addEventListener('change',()=>years().catch(fail));
+year.addEventListener('change',clear);button.addEventListener('click',show);
+(async()=>{try{button.disabled=true;const rows=await api('districts');options(district,rows,'oktmo',r=>r.municipality);await indicators();}catch(e){fail(e);}})();
+</script></body></html>

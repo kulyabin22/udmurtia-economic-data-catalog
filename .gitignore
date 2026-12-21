@@ -1,0 +1,11 @@
+.idea/
+.venv/
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-*
+*.tmp
+*.zip
+data_115_*.csv
+sources/
+udmurtia.sqlite
